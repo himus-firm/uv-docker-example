@@ -1,5 +1,7 @@
 # uv-docker-example
 
+[![CodSpeed](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json)](https://app.codspeed.io/himus-firm/uv-docker-example?utm_source=badge)
+
 An example project for using uv in Docker images, with a focus on best practices for developing with
 the project mounted in the local image.
 
@@ -112,4 +114,13 @@ To build the multistage image:
 
 ```console
 $ docker build . --file multistage.Dockerfile
+```
+ytest-codspeed). They cover the `GET /`
+request path, OpenAPI schema generation, and the `hello` entrypoint. They run in CI on every pull
+request and on `main`, and results are tracked on [CodSpeed](https://app.codspeed.io/himus-firm/uv-docker-example).
+
+To run them locally:
+
+```console
+$ uv run pytest tests/ --codspeed
 ```
